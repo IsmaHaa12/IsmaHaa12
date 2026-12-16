@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./profile-banner-v2.png"
-     alt="IsmaHaa Developer Banner"
+     alt="IsmaHaa Anime Developer Banner"
      width="100%"/>
 </p>
 
