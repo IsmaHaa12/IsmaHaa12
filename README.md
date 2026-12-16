@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="./profile-banner-v2.png"
-     alt="IsmaHaa Anime Developer Banner"
-     width="100%"/>
+  <img src="./IsmaHaa%20Anime%20Developer%20Banner.png"
+       alt="IsmaHaa Anime Developer Banner"
+       width="100%"/>
 </p>
+
 
 <h1 align="center">Welcome to my SEKAI ✦</h1>
 <p align="center">
